@@ -5,12 +5,16 @@ import {
   createRoutesFromElements,
   Route
 } from 'react-router-dom'
+import Mainlayout from './layout/Mainlayout'
+import HomePage from './pages/HomePage'
 
 function App() {
 
   const router = createBrowserRouter(
     createRoutesFromElements(
-      <Route index element={<h1>Hello world</h1>}/>
+      <Route path='/' element={<Mainlayout/>}>
+        <Route index element={<HomePage/>}/>
+      </Route>
     )
   )
 
