@@ -9,7 +9,7 @@ const Hero = () => {
           Full Stack Developer
         </h1>
         <p className='text-gray-400 text-[19px] font-medium sm:text-[22px]'>
-          I craft beautiful, responsive web experience wuith modern
+          I craft beautiful, responsive web experience with modern
           technologies. Passionate about clean code, innovative solutions, and
           bringing ideas to life.
         </p>
