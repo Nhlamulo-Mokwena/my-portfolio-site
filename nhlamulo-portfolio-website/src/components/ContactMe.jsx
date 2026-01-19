@@ -6,7 +6,7 @@ import { BiLogoGmail } from 'react-icons/bi'
 
 const ContactMe = () => {
   return (
-    <div className='bg-black p-5'>
+    <div id='contacts' className='bg-black p-5'>
       <div className='border h-90 p-5 flex flex-col justify-center items-center
       text-center'>
           <h1 className='text-blue-500 font-semibold text-3xl'>
@@ -17,15 +17,15 @@ const ContactMe = () => {
             build something amazing together.
           </p>
           <div className='mt-7 text-white grid grid-cols-3 gap-5'>
-            <Link to={''} className='hover:text-blue-500'>
+            <Link to={'https://www.linkedin.com/in/nhlamulo-mokwena-947a0b321/'} className='hover:text-blue-500'>
               <FaLinkedin size={40}/>
             </Link>
-            <Link to={''} className='hover:text-blue-500'>
+            <Link to={'https://github.com/Nhlamulo-Mokwena'} className='hover:text-blue-500'>
               <FaGithub size={40}/>
             </Link>
-            <Link to={''} className='hover:text-blue-500'>
+            <a href="mailto:mokwenaphillimon9@gmail.com?subject=Inquiry&body=Hello," className='hover:text-blue-500'>
               <BiLogoGmail size={40}/>
-            </Link>
+            </a> 
           </div>
       </div>
     </div>

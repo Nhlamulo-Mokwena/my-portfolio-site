@@ -1,7 +1,7 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
 
-const ProjectCard = ({name,desc,techStack}) => {
+const ProjectCard = ({name,desc,techStack,link}) => {
   return (
     <div className='bg-gray-800 p-5 text-white shadow rounded-2xl'>
       <h1 className='text-blue-500 font-medium text-2xl mb-4'>{name}</h1>
@@ -14,7 +14,7 @@ const ProjectCard = ({name,desc,techStack}) => {
       ))}
       </div>
       <Link
-        to={'/project/1'}
+        to={link}
         className='text-blue-500 font-medium text-[17px] hover:text-blue-600'
       >
         View project

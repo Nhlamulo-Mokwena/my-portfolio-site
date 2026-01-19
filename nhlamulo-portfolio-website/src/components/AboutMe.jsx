@@ -1,8 +1,9 @@
 import React from 'react'
+import DownloadButton from '../components/DownloadButton'
 
 const AboutMe = () => {
   return (
-    <div className='bg-gray-900 text-white p-5'>
+    <div id='about' className='bg-gray-900 text-white p-5'>
       <h1 className='text-center font-medium text-3xl text-blue-500 mb-7 mt-7'>
           About Me
         </h1>
@@ -35,10 +36,7 @@ const AboutMe = () => {
         </div>
         <div>
           <div className='h-20 flex justify-center items-center mt-10'>
-            <button className='border-2 border-blue-400 opacity-65 p-5 shadow rounded-2xl mb-2
-            hover:bg-blue-500 hover:text-white hover:cursor-pointer'>
-              Download Resume
-            </button>
+            <DownloadButton/>
           </div>
         </div>
       </div>
